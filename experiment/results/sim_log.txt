@@ -1,0 +1,15 @@
+leaderboard done 0.1
+kuhn defenders 20 kept 20 nash expl 0.0016326260505063334
+leduc defenders 20 kept 20 nash expl 0.0022398482468605346
+tasks 2880
+  0/2880  13s
+  300/2880  21s
+  600/2880  29s
+  900/2880  38s
+  1200/2880  46s
+  1500/2880  55s
+  1800/2880  65s
+  2100/2880  132s
+  2400/2880  211s
+  2700/2880  292s
+done 340.3 s
