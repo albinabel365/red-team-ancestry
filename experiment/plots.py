@@ -106,7 +106,7 @@ def box(x, y, w, h, head, body, color, fc="#FFFFFF"):
 box(0.4, 2.0, 3.0, 2.6, "Defender (frozen)", "a CFR snapshot, or a\nnear-perfect strategy\nwith one damaged habit", INK, "#EEF1F6")
 box(5.0, 4.45, 4.0, 1.75, "Stranger", "starts from coin flips\nknows nothing", BLUE)
 box(5.0, 2.45, 4.0, 1.75, "Sibling", "starts from the defender's\ntraining partner (its habits)", AMBER)
-box(5.0, 0.45, 4.0, 1.75, "Softened sibling", "same start, confidence\nflattened (logits × 0.25)", GREEN)
+box(5.0, 0.45, 4.0, 1.75, "Softened sibling", "same start, dials pulled\npart-way back to 50/50", GREEN)
 box(10.5, 2.0, 3.1, 2.6, "Referee (exact)", "best response computed\non the full game tree:\nthe true weakness g*", MUTED, "#F4EFE3")
 for yy in (5.3, 3.3, 1.3):
     ax.annotate("", xy=(5.0, yy), xytext=(3.45, 3.3), arrowprops=dict(arrowstyle="<->", color=MUTED, lw=1.4))

@@ -13,8 +13,11 @@ experiment/
   sim.py        main run (~6 min, 10 processes) -> results/summary.json, runs.csv
   analyze.py    scores P1–P8 -> results/analysis.json
   explore.py    POST-HOC analyses -> results/explore.json, runs_confident.csv
-  plots.py      figures -> ../diagrams/
-diagrams/       d1–d9 PNGs used in the article
+  plots.py      result figures -> ../diagrams/d*.png
+  explain.py    explanatory figures (rules, dials, regret, learning) -> ../diagrams/e*.png
+diagrams/       d1–d9 (results) and e1–e7 (explanations) used in the article
 ```
 
 Requirements: Python 3.10+, numpy, scipy, matplotlib. CPU only.
+
+Article: "The Sparring Partner Who Knew Your Habits" (Medium).

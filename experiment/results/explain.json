@@ -1,0 +1,52 @@
+{
+ "nash_dials": {
+  "You, first move|Jack": 0.20336006299450582,
+  "You, first move|Queen": 0.0001729166666666667,
+  "You, first move|King": 0.6245037908028361,
+  "You, after you checked\nand they bet|Jack": 1.5690903028269624e-05,
+  "You, after you checked\nand they bet|Queen": 0.5388160677414068,
+  "You, after you checked\nand they bet|King": 0.9999667107158638,
+  "Opponent, after\nyou checked|Jack": 0.3308194392540256,
+  "Opponent, after\nyou checked|Queen": 0.00018863636363636364,
+  "Opponent, after\nyou checked|King": 0.999975,
+  "Opponent, after\nyou bet|Jack": 2.5e-05,
+  "Opponent, after\nyou bet|Queen": 0.33763037489851605,
+  "Opponent, after\nyou bet|King": 0.999975
+ },
+ "e3": {
+  "fair": -0.05555555555555555,
+  "gstar": 0.11184395137197486,
+  "rec_stranger": 0.9748109479825839,
+  "rec_sibling": 0.7709718041562297
+ },
+ "cfr_step": {
+  "value_check": -1.25,
+  "value_bet": -0.5,
+  "value_mix": -0.875,
+  "regret_check": -0.375,
+  "regret_bet": 0.375
+ },
+ "cfr_trace_final_avg": 0.1969726750464829,
+ "start_queen_bet": {
+  "stranger": 0.5,
+  "sibling": 0.019611167742897586,
+  "softened": 0.27329625155234555
+ },
+ "queen_tries_at": {
+  "stranger": {
+   "1000": 188.17651199008205,
+   "4000": 881.9361804017152,
+   "16000": 4070.3844178766008
+  },
+  "sibling": {
+   "1000": 7.499858960722532,
+   "4000": 33.73081167986319,
+   "16000": 214.56440159502498
+  },
+  "softened": {
+   "1000": 112.6024470323496,
+   "4000": 601.5080322819314,
+   "16000": 3731.1810335796235
+  }
+ }
+}
