@@ -15,9 +15,11 @@ experiment/
   explore.py    POST-HOC analyses -> results/explore.json, runs_confident.csv
   plots.py      result figures -> ../diagrams/d*.png
   explain.py    explanatory figures (rules, dials, regret, learning) -> ../diagrams/e*.png
-diagrams/       d1–d9 (results) and e1–e7 (explanations) used in the article
+  cfr_explainer.py  figures for Part 1 (honesty, 1-in-4 rule, valley, chase, convergence) -> ../diagrams/f*.png
+  cfr_kuhn_minimal.py  CFR for Kuhn poker in ~30 lines of plain Python (no libraries)
+diagrams/       d1–d10 (results), e1–e7 and f1–f5 (explanations)
 ```
 
 Requirements: Python 3.10+, numpy, scipy, matplotlib. CPU only.
 
-Article: "The Sparring Partner Who Knew Your Habits" (Medium).
+Articles (series *Bluffs, Regrets and Red Teams*): Part 1 "The Notebook of Regrets" (how CFR finds Nash equilibrium) and Part 2 "The Sparring Partner Who Knew Your Habits" (the red-team experiment).
