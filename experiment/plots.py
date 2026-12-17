@@ -300,3 +300,29 @@ for (n, h, b), y, c in zip(items, np.linspace(0.88, 0.1, len(items)), cs):
     ax.text(0.085, y + 0.03, h, fontsize=15, fontweight="bold", va="center")
     ax.text(0.085, y - 0.035, b, fontsize=12.5, color=MUTED, va="center")
 save(fig, "d9_guide.png")
+
+# ------------------------------------------------------------- d10 Leduc close-up
+fig = plt.figure(figsize=(14, 7))
+title(fig, "Leduc poker: nobody finds the whole leak",
+      "Share of the true leak found (median across 20 defenders, each averaged over 16 runs). The shaded band is what even the best team missed.")
+ax = fig.add_axes([0.07, 0.12, 0.68, 0.68])
+t = E["leduc_table"]; b = t["budgets"]
+best = np.maximum.reduce([np.array(t[a]) for a in ("stranger", "sibling", "softened", "ensemble")])
+ax.fill_between(b, best, 1.0, color=GRID, alpha=0.8, zorder=0)
+ax.text(b[-1] / 1.6, 0.93, f"missed: {1 - best[-1]:.0%} after 64k hands", ha="right", fontsize=12.5, color=MUTED)
+ends = []
+for arm in ("stranger", "softened", "sibling", "ensemble"):
+    ls, mk = ARMS_STYLE[arm]
+    ax.plot(b, t[arm], ls=ls, marker=mk, color=ARMC[arm], lw=2.2, ms=8, mec=BG, mew=2, zorder=3)
+    ends.append(t[arm][-1])
+lab = spread(ends, 0.065)
+for arm, yl, yv in zip(("stranger", "softened", "sibling", "ensemble"), lab, ends):
+    ax.text(b[-1] * 1.2, yl, f"{ARML[arm]}  {yv:.0%}", fontsize=12.5, va="center", color=INK)
+ax.axhline(1, color=MUTED, ls=":", lw=1.2); ax.axhline(0, color=MUTED, lw=1)
+ax.text(b[0], 1.02, "whole leak", fontsize=11, color=MUTED)
+ax.text(b[1] * 1.25, -0.12, "below 0: playing worse than perfect play", fontsize=11, color=MUTED, va="top")
+ax.set_xscale("log"); ax.xaxis.set_major_formatter(plt.FuncFormatter(hands))
+ax.set_xticks(b); ax.minorticks_off(); ax.set_xlim(b[0] / 1.3, b[-1] * 1.3); ax.set_ylim(-0.4, 1.08)
+ax.set_xlabel("Hands played by the red team"); ax.set_ylabel("Share of the true leak found")
+clean(ax)
+save(fig, "d10_leduc.png")
